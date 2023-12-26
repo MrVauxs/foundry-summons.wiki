@@ -13,6 +13,7 @@ When summoning using Foundry Summons, you can provide the following arguments to
 | options.defaultFilters | true | Whether to include the default system + settings filters (such as filtering out image-less creatures). |
 | options.defaultSorting | true | As above but for sorting. |
 | options.noAnimation | false | Disables animations if true, causing the token to spawn with 0 opacity. Use it when adding your own one-off animations. |
+| options.autoPick | undefined | If true, skips the summoning menu and goes directly to picking a location and summoning if there is only one creature to summon. |
 
 
 # Filters
